@@ -303,6 +303,15 @@ strong {
     --nav-link-accent: #fbbf24;
 }
 
+.nav__link[href*="redes-de-computadores"] {
+     --nav-link-accent: #38bdf8;
+}
+
+.nav__link[href*="redes-de-computadores"]:hover,
+.nav__link[href*="redes-de-computadores"].active-link {
+     color: #38bdf8;
+}
+
 .nav__link[href*="analise-de-dados/analise-de-dados.html"] {
     --nav-link-accent: #818cf8;
 }
@@ -341,9 +350,43 @@ strong {
     --nav-link-accent: #10b981;
 }
 
+.footer__links a[href*="formatacao/formatacao.html"]:hover {
+    color: #60a5fa;
+}
+
+.footer__links a[href*="recuperacao-de-dados/recuperacao-de-dados.html"]:hover {
+    color: #c084fc;
+}
+
+.footer__links a[href*="limpeza/limpeza.html"]:hover {
+    color: #fbbf24;
+}
+
+.footer__links a[href*="redes-de-computadores"]:hover {
+    color: #38bdf8;
+}
+
 .footer__links a[href*="criacao-site"]:hover,
 .footer__links a[href*="criacao-de-site"]:hover {
     color: #f472b6;
+}
+
+.footer__links a[href*="aulas-particulares/aula-particular.html"]:hover {
+    color: #fb923c;
+}
+
+.footer__links a[href*="suporte-remoto/suporte-remoto.html"]:hover {
+    color: #22d3ee;
+}
+
+.footer__links a[href*="analise-de-dados/analise-de-dados.html"]:hover {
+    color: #818cf8;
+}
+
+.footer__links a[href*="servicos/servicos.html"]:hover,
+.footer__links a[href*="#clientes"]:hover,
+.footer__links a[href*="#contato"]:hover {
+    color: #10b981;
 }
 
 .nav__link:hover {
@@ -1078,66 +1121,90 @@ strong {
 }
 
 .tipos-formatacao-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
     padding: 80px 0;
     border-top: 1px solid var(--color-border);
     border-bottom: 1px solid var(--color-border);
-    transition: background 0.5s ease;
+    transition: background 0.55s ease, border-color 0.55s ease;
 }
 
 .tipos-formatacao-section.fundo-go {
-    background: #1e0f0a;
-    background-image: 
-        radial-gradient(ellipse at 30% 20%, rgba(234, 88, 12, 0.22) 0%, transparent 65%),
-        radial-gradient(ellipse at 70% 80%, rgba(251, 146, 60, 0.14) 0%, transparent 55%),
-        radial-gradient(ellipse at 50% 50%, rgba(234, 88, 12, 0.06) 0%, transparent 40%);
+    --formatacao-accent: #fb923c;
+    --formatacao-accent-light: #fdba74;
+    --formatacao-accent-rgb: 251, 146, 60;
+    background:
+        radial-gradient(ellipse at 18% 12%, rgba(234, 88, 12, 0.24), transparent 42%),
+        radial-gradient(ellipse at 82% 82%, rgba(251, 146, 60, 0.16), transparent 38%),
+        linear-gradient(135deg, #120b08, #28150d 68%, #160d08);
+    border-color: rgba(251, 146, 60, 0.18);
 }
 
 .tipos-formatacao-section.fundo-standard {
-    background: #0d1b2a;
-    background-image: 
-        radial-gradient(ellipse at 30% 20%, rgba(16, 185, 129, 0.15) 0%, transparent 60%),
-        radial-gradient(ellipse at 70% 80%, rgba(56, 189, 248, 0.08) 0%, transparent 50%),
-        radial-gradient(ellipse at 50% 50%, rgba(16, 185, 129, 0.05) 0%, transparent 40%);
+    --formatacao-accent: #60a5fa;
+    --formatacao-accent-light: #93c5fd;
+    --formatacao-accent-rgb: 96, 165, 250;
+    background:
+        radial-gradient(ellipse at 18% 12%, rgba(96, 165, 250, 0.21), transparent 42%),
+        radial-gradient(ellipse at 82% 82%, rgba(34, 211, 238, 0.12), transparent 38%),
+        linear-gradient(135deg, #09111b, #102238 68%, #0b1724);
+    border-color: rgba(96, 165, 250, 0.18);
 }
 
 .tipos-formatacao-section.fundo-pro {
-    background: #0f172a;
-    background-image: 
-        radial-gradient(ellipse at 30% 20%, rgba(51, 102, 204, 0.20) 0%, transparent 60%),
-        radial-gradient(ellipse at 70% 80%, rgba(99, 102, 241, 0.12) 0%, transparent 50%),
-        radial-gradient(ellipse at 50% 50%, rgba(51, 102, 204, 0.06) 0%, transparent 40%);
+    --formatacao-accent: #818cf8;
+    --formatacao-accent-light: #a5b4fc;
+    --formatacao-accent-rgb: 129, 140, 248;
+    background:
+        radial-gradient(ellipse at 18% 12%, rgba(99, 102, 241, 0.23), transparent 42%),
+        radial-gradient(ellipse at 82% 82%, rgba(129, 140, 248, 0.16), transparent 38%),
+        linear-gradient(135deg, #0b0c18, #1a1b38 68%, #101226);
+    border-color: rgba(129, 140, 248, 0.2);
 }
 
 .tipos-formatacao-section.fundo-educacional {
-    background: #0d1b2a;
-    background-image: 
-        radial-gradient(ellipse at 30% 20%, rgba(251, 191, 36, 0.18) 0%, transparent 60%),
-        radial-gradient(ellipse at 70% 80%, rgba(96, 165, 250, 0.12) 0%, transparent 50%),
-        radial-gradient(ellipse at 50% 50%, rgba(251, 191, 36, 0.06) 0%, transparent 40%);
+    --formatacao-accent: #fbbf24;
+    --formatacao-accent-light: #fcd34d;
+    --formatacao-accent-rgb: 251, 191, 36;
+    background:
+        radial-gradient(ellipse at 18% 12%, rgba(251, 191, 36, 0.22), transparent 42%),
+        radial-gradient(ellipse at 82% 82%, rgba(96, 165, 250, 0.14), transparent 38%),
+        linear-gradient(135deg, #100f09, #29220f 68%, #16170d);
+    border-color: rgba(251, 191, 36, 0.2);
 }
 
 .tipos-formatacao-section.fundo-gamer {
-    background: #1a0b2e;
-    background-image: 
-        radial-gradient(ellipse at 30% 20%, rgba(139, 92, 246, 0.20) 0%, transparent 60%),
-        radial-gradient(ellipse at 70% 80%, rgba(59, 130, 246, 0.15) 0%, transparent 50%),
-        radial-gradient(ellipse at 50% 50%, rgba(139, 92, 246, 0.08) 0%, transparent 40%);
+    --formatacao-accent: #a78bfa;
+    --formatacao-accent-light: #c4b5fd;
+    --formatacao-accent-rgb: 167, 139, 250;
+    background:
+        radial-gradient(ellipse at 18% 12%, rgba(139, 92, 246, 0.24), transparent 42%),
+        radial-gradient(ellipse at 82% 82%, rgba(59, 130, 246, 0.16), transparent 38%),
+        linear-gradient(135deg, #0d0917, #24143b 68%, #120d22);
+    border-color: rgba(167, 139, 250, 0.22);
 }
 
 .tipos-formatacao-section.fundo-premium {
-    background: #1a150e;
-    background-image: 
-        radial-gradient(ellipse at 30% 20%, rgba(234, 179, 8, 0.18) 0%, transparent 60%),
-        radial-gradient(ellipse at 70% 80%, rgba(234, 179, 8, 0.10) 0%, transparent 50%),
-        radial-gradient(ellipse at 50% 50%, rgba(234, 179, 8, 0.06) 0%, transparent 40%);
+    --formatacao-accent: #eab308;
+    --formatacao-accent-light: #fde047;
+    --formatacao-accent-rgb: 234, 179, 8;
+    background:
+        radial-gradient(ellipse at 18% 12%, rgba(234, 179, 8, 0.22), transparent 42%),
+        radial-gradient(ellipse at 82% 82%, rgba(250, 204, 21, 0.12), transparent 38%),
+        linear-gradient(135deg, #100e08, #2b250f 68%, #191508);
+    border-color: rgba(234, 179, 8, 0.22);
 }
 
 .tipos-formatacao-section.fundo-enterprise {
-    background: #0a0f1a;
-    background-image: 
-        radial-gradient(ellipse at 30% 20%, rgba(59, 130, 246, 0.18) 0%, transparent 60%),
-        radial-gradient(ellipse at 70% 80%, rgba(147, 197, 253, 0.10) 0%, transparent 50%),
-        radial-gradient(ellipse at 50% 50%, rgba(59, 130, 246, 0.05) 0%, transparent 40%);
+    --formatacao-accent: #3b82f6;
+    --formatacao-accent-light: #93c5fd;
+    --formatacao-accent-rgb: 59, 130, 246;
+    background:
+        radial-gradient(ellipse at 18% 12%, rgba(59, 130, 246, 0.24), transparent 42%),
+        radial-gradient(ellipse at 82% 82%, rgba(147, 197, 253, 0.13), transparent 38%),
+        linear-gradient(135deg, #080e18, #102746 68%, #0a1422);
+    border-color: rgba(59, 130, 246, 0.22);
 }
 
 .tipo-descricao {
@@ -1146,16 +1213,16 @@ strong {
     color: var(--color-text-secondary);
     margin: 20px 0 30px;
     padding: 16px 24px;
-    background: rgba(16, 185, 129, 0.06);
+    background: rgba(var(--formatacao-accent-rgb, 96, 165, 250), 0.07);
     border-radius: var(--radius-lg);
-    border: 1px solid rgba(16, 185, 129, 0.12);
+    border: 1px solid rgba(var(--formatacao-accent-rgb, 96, 165, 250), 0.16);
     max-width: 700px;
     margin-left: auto;
     margin-right: auto;
 }
 
 .tipo-descricao strong {
-    color: var(--color-primary-light);
+    color: var(--formatacao-accent-light, var(--color-primary-light));
 }
 
 .recuperacao-arquivos,
@@ -3687,7 +3754,7 @@ strong {
     display: grid;
     grid-auto-flow: column;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: repeat(5, auto);
+    grid-template-rows: repeat(6, auto);
     gap: 10px 24px;
 }
 
@@ -4580,9 +4647,24 @@ strong {
 .tipos-formatacao-section #tipoFormatacaoTabs .filter-tab--active,
 .tipos-formatacao-section #soFilterTabs .filter-tab--active {
     color: #07120e;
-    background: linear-gradient(135deg, var(--color-primary-light), var(--color-primary));
+    background: linear-gradient(135deg, var(--formatacao-accent-light, var(--color-primary-light)), var(--formatacao-accent, var(--color-primary)));
     border-color: transparent;
-    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.2);
+    box-shadow: 0 6px 20px rgba(var(--formatacao-accent-rgb, 96, 165, 250), 0.24);
+}
+
+.tipos-formatacao-section #tipoFormatacaoTabs .filter-tab:not(.filter-tab--active):hover {
+    color: var(--formatacao-accent-light, var(--color-white));
+    background: rgba(var(--formatacao-accent-rgb, 96, 165, 250), 0.09);
+    border-color: rgba(var(--formatacao-accent-rgb, 96, 165, 250), 0.28);
+}
+
+.tipos-formatacao-section #tipoFormatacaoTabs,
+.tipos-formatacao-section #tipoFormatacaoDescricao,
+.tipos-formatacao-section #soFilterTabs,
+.tipos-formatacao-section #formatacaoCardsGrid,
+.tipos-formatacao-section .gerador-pacote-trigger {
+    position: relative;
+    z-index: 1;
 }
 
 .tipos-formatacao-section #soFilterTabs {
