@@ -1089,7 +1089,9 @@
         {"imagem": "img/Jogos/Gta_san_andreas_logo.webp"},
         {"imagem": "img/Jogos/Multi Theft Auto.webp"},
         {"imagem": "img/Jogos/God of War 1.webp"},
-        {"imagem": "img/Jogos/Hollow-Knight-Silksong-Logo.webp"}
+        {"imagem": "img/Jogos/Hollow-Knight-Silksong-Logo.webp"},
+        {"imagem": "img/Jogos/Life is Strange.webp"},
+        {"imagem": "img/Jogos/DARK SOULS™: REMASTERED.webp"}
       ]
     },
     {
@@ -1122,6 +1124,8 @@
         {"imagem": "img/Jogos/Multi Theft Auto.webp"},
         {"imagem": "img/Jogos/God of War 1.webp"},
         {"imagem": "img/Jogos/Hollow-Knight-Silksong-Logo.webp"},
+        {"imagem": "img/Jogos/Life is Strange.webp"},
+        {"imagem": "img/Jogos/DARK SOULS™: REMASTERED.webp"},
         {"imagem": "img/Jogos/Stardew Valley.webp"},
         {"imagem": "img/Jogos/Farm Together 2.webp"},
         {"imagem": "img/Jogos/Need for Speed Undercover.webp"},
@@ -1129,7 +1133,10 @@
         {"imagem": "img/Jogos/logo-bombapatch.webp"},
         {"imagem": "img/Jogos/Bully: Scholarship Edition.webp"},
         {"imagem": "img/Jogos/Red-Dead-Redemption-Logo.webp"},
-        {"imagem": "img/Jogos/Grand Theft Auto: Chinatown Wars.webp"}
+        {"imagem": "img/Jogos/Grand Theft Auto: Chinatown Wars.webp"},
+        {"imagem": "img/Jogos/Life is Strange 2.webp"},
+        {"imagem": "img/Jogos/Divinity: Original Sin - Enhanced Edition.webp"},
+        {"imagem": "img/Jogos/DARK SOULS™ II.webp"}
       ]
     },
     {
@@ -1162,6 +1169,8 @@
         {"imagem": "img/Jogos/Multi Theft Auto.webp"},
         {"imagem": "img/Jogos/God of War 1.webp"},
         {"imagem": "img/Jogos/Hollow-Knight-Silksong-Logo.webp"},
+        {"imagem": "img/Jogos/Life is Strange.webp"},
+        {"imagem": "img/Jogos/DARK SOULS™: REMASTERED.webp"},
         {"imagem": "img/Jogos/Stardew Valley.webp"},
         {"imagem": "img/Jogos/Farm Together 2.webp"},
         {"imagem": "img/Jogos/Need for Speed Undercover.webp"},
@@ -1170,6 +1179,9 @@
         {"imagem": "img/Jogos/Bully: Scholarship Edition.webp"},
         {"imagem": "img/Jogos/Red-Dead-Redemption-Logo.webp"},
         {"imagem": "img/Jogos/Grand Theft Auto: Chinatown Wars.webp"},
+        {"imagem": "img/Jogos/Life is Strange 2.webp"},
+        {"imagem": "img/Jogos/Divinity: Original Sin - Enhanced Edition.webp"},
+        {"imagem": "img/Jogos/DARK SOULS™ II.webp"},
         {"imagem": "img/Jogos/Dying Light.webp"},
         {"imagem": "img/Jogos/Grand Theft Auto IV & Episodes From Liberty City.webp"},
         {"imagem": "img/Jogos/IV  MP.webp"},
@@ -1177,7 +1189,8 @@
         {"imagem": "img/Jogos/Cuphead.webp"},
         {"imagem": "img/Jogos/elden_ring_logo.webp"},
         {"imagem": "img/Jogos/Balatro.webp"},
-        {"imagem": "img/Jogos/Project Zomboid.webp"}
+        {"imagem": "img/Jogos/Project Zomboid.webp"},
+        {"imagem": "img/Jogos/DARK SOULS™ III.webp"}
       ]
     },
     {
@@ -1210,6 +1223,8 @@
         {"imagem": "img/Jogos/Multi Theft Auto.webp"},
         {"imagem": "img/Jogos/God of War 1.webp"},
         {"imagem": "img/Jogos/Hollow-Knight-Silksong-Logo.webp"},
+        {"imagem": "img/Jogos/Life is Strange.webp"},
+        {"imagem": "img/Jogos/DARK SOULS™: REMASTERED.webp"},
         {"imagem": "img/Jogos/Stardew Valley.webp"},
         {"imagem": "img/Jogos/Farm Together 2.webp"},
         {"imagem": "img/Jogos/Need for Speed Undercover.webp"},
@@ -1218,6 +1233,9 @@
         {"imagem": "img/Jogos/Bully: Scholarship Edition.webp"},
         {"imagem": "img/Jogos/Red-Dead-Redemption-Logo.webp"},
         {"imagem": "img/Jogos/Grand Theft Auto: Chinatown Wars.webp"},
+        {"imagem": "img/Jogos/Life is Strange 2.webp"},
+        {"imagem": "img/Jogos/Divinity: Original Sin - Enhanced Edition.webp"},
+        {"imagem": "img/Jogos/DARK SOULS™ II.webp"},
         {"imagem": "img/Jogos/Dying Light.webp"},
         {"imagem": "img/Jogos/Grand Theft Auto IV & Episodes From Liberty City.webp"},
         {"imagem": "img/Jogos/IV  MP.webp"},
@@ -1226,6 +1244,7 @@
         {"imagem": "img/Jogos/elden_ring_logo.webp"},
         {"imagem": "img/Jogos/Balatro.webp"},
         {"imagem": "img/Jogos/Project Zomboid.webp"},
+        {"imagem": "img/Jogos/DARK SOULS™ III.webp"},
         {"imagem": "img/Jogos/minecraft-logo.webp"},
         {"imagem": "img/Jogos/Legacy Launcher.webp"},
         {"imagem": "img/Jogos/Grand-Theft-Auto-V-Logo.webp"},

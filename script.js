@@ -3142,6 +3142,8 @@ document.addEventListener('DOMContentLoaded', function() {
                 'bomba patch': 'Bomba Patch',
                 'bombapatch': 'Bomba Patch',
                 'resident evil code: veronica x': 'Resident Evil CODE: Veronica X',
+                'dark souls™ ii': 'DARK SOULS™ II',
+                'dark souls™ iii': 'DARK SOULS™ III',
                 'grand theft auto i': 'Grand Theft Auto',
                 'grand theft auto iii': 'Grand Theft Auto III',
                 'grand theft auto iv & episodes from liberty city': 'Grand Theft Auto IV & Episodes From Liberty City',
